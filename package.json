@@ -1,0 +1,22 @@
+{
+  "name": "bakeryproducts",
+  "version": "1.0.0",
+  "description": "Simple product API for cakes",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["nodejs", "express", "mongodb", "api"],
+  "author": "Suzzane Oyeniyi-Israel",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
